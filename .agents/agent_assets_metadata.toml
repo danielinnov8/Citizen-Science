@@ -54,3 +54,10 @@ uri = "file://prod-imports/outreach-research-2026-08-12.sql"
 type = "unspecified"
 title = "Production outreach research import (SQL)"
 description = "Run in the Neon SQL Editor to copy all 341 researched contact profiles (299 with email candidates) from dev into the production admin portal. Idempotent; never touches the approved-email column."
+
+[[outputs]]
+id = "79OaShZIm5-GYKqiUoctj"
+uri = "file://.local/pl-citizen-science.pdf"
+type = "pdf"
+title = "Citizen Science P&L"
+description = "Simple profit and loss statement for the hackathon period: $2,505 revenue, $1,575 total expenses, $930 net profit."
