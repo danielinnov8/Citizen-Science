@@ -36,7 +36,15 @@ async function main(): Promise<void> {
     return rest;
   });
 
-  writeFileSync(OUT_PATH, JSON.stringify(seed, null, 2) + "\n", "utf8");
+  // Match the committed snapshot's existing formatting so re-dumps produce a
+  // minimal diff: single-space indent and non-ASCII characters escaped as
+  // \uXXXX (plain JSON.stringify emits raw UTF-8, which would reformat every
+  // accented name and dash in the file).
+  const json = JSON.stringify(seed, null, 1).replace(
+    /[\u0080-\uFFFF]/g,
+    (ch) => `\\u${ch.charCodeAt(0).toString(16).padStart(4, "0")}`,
+  );
+  writeFileSync(OUT_PATH, json + "\n", "utf8");
   console.log(`Wrote ${seed.length} profiles to ${OUT_PATH}`);
   await pool.end();
 }

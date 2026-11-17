@@ -3264,6 +3264,46 @@
   "ownerUserId": null
  },
  {
+  "slug": "amjad-masad",
+  "name": "Amjad Masad",
+  "group": "thought_leader",
+  "field": "Software & AI",
+  "era": "b. 1986",
+  "summary": "Jordanian-American entrepreneur and founder/CEO of Replit, the browser-based development environment used by tens of millions. He pioneered zero-setup programming in the browser and, with Ghostwriter and Replit Agent, helped ignite the era of AI-assisted and natural-language software creation.",
+  "contributions": [
+   "Founded Replit, pioneering zero-setup, browser-native programming environments",
+   "Mainstreamed AI pair programming with Ghostwriter (2022)",
+   "Launched Replit Agent (2024), turning natural-language descriptions into deployed applications"
+  ],
+  "quotes": [],
+  "imageUrl": "https://cdn.sanity.io/images/bj34pdbp/migration/34acdd3c40a6b8b5de72375b97dfd853818ebfcb-1200x800.jpg?w=1200&h=630&fit=max&fm=jpg",
+  "relatedCategorySlugs": [
+   "computer-science"
+  ],
+  "sources": [
+   {
+    "url": "https://replit.com",
+    "title": "Replit"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Amjad_Masad",
+    "title": "Wikipedia"
+   }
+  ],
+  "patents": [],
+  "nobelPrizes": [],
+  "tagline": null,
+  "lifespan": null,
+  "birthplace": null,
+  "biography": [],
+  "timeline": [],
+  "storyContributions": [],
+  "legacy": [],
+  "didYouKnow": [],
+  "storyTheme": null,
+  "ownerUserId": null
+ },
+ {
   "slug": "amnesty-international",
   "name": "Amnesty International",
   "group": "organization",
@@ -6630,7 +6670,7 @@
   "name": "Barbara McClintock",
   "group": "scientist",
   "field": "Genetics, Cytogenetics",
-  "era": "20th-Century Genetics",
+  "era": "1902\u20131992",
   "summary": "Barbara McClintock was a pioneering American cytogeneticist whose groundbreaking research on maize revealed the existence of mobile genetic elements, or \"jumping genes.\" Her discoveries in the mid-20th century challenged established views of a static genome and fundamentally changed the understanding of heredity. She was awarded the Nobel Prize in Physiology or Medicine in 1983 for her work.",
   "contributions": [
    "Discovery of Mobile Genetic Elements (Transposons): McClintock identified \"transposons\" or \"jumping genes\" in maize that can change positions within a genome, revealing the dynamic nature of genetic information.",
@@ -17653,7 +17693,7 @@
   "name": "Enrico Fermi",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1901\u20131954",
   "summary": "Enrico Fermi was an Italian-American physicist renowned for his pivotal contributions to nuclear and particle physics, statistical mechanics, and quantum theory. He is widely recognized as the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and played a significant role in the Manhattan Project. Fermi received the 1938 Nobel Prize in Physics for his work with slow neutrons and the production of new radioactive elements [1, 2, 3].",
   "contributions": [
    "Fermi-Dirac Statistics: He developed the quantum statistical mechanics that governs the behavior of systems of identical half-integer spin particles, now known as fermions [1, 2, 14, 19].",
@@ -18257,6 +18297,120 @@
   "ownerUserId": null
  },
  {
+  "slug": "erik-reinertsen",
+  "name": "Erik Reinertsen",
+  "group": "scientist",
+  "field": "Medicine & Artificial Intelligence",
+  "era": "Contemporary",
+  "summary": "Erik Reinertsen, MD, PhD is a physician-scientist working at the intersection of medicine and artificial intelligence. He leads healthcare, life sciences, and scientific research partnerships at OpenAI. Previously he built and led data science and engineering at Prometheus Biosciences from startup through IPO to its $10.8B acquisition by Merck, evaluated investments at Takeda Ventures, and led AI product and strategy at Standard Model Biomedicine. His research applies machine learning to physiological and clinical data \u2014 including contrastive learning for ECG modeling and a widely cited study of mortality risk markers in hospitalized COVID-19 patients.",
+  "contributions": [
+   "Built and led data science and engineering at Prometheus Biosciences from startup through IPO to its $10.8B acquisition by Merck",
+   "Developed patient contrastive learning, a self-supervised approach to modeling electrocardiogram data",
+   "Co-authored a widely cited JAMA Network Open study linking red blood cell distribution width to COVID-19 mortality risk",
+   "Leads healthcare, life sciences, and scientific research partnerships at OpenAI"
+  ],
+  "quotes": [],
+  "imageUrl": "/avatars/erik-reinertsen.jpg",
+  "relatedCategorySlugs": [
+   "human-health",
+   "neuroscience"
+  ],
+  "sources": [
+   {
+    "url": "https://erikreinertsen.com",
+    "title": "erikreinertsen.com"
+   },
+   {
+    "url": "https://www.bioeng.ucla.edu/erik-reinertsen",
+    "title": "UCLA Bioengineering \u2014 Erik Reinertsen"
+   },
+   {
+    "url": "https://www.standardmodel.bio/team/erik/",
+    "title": "Standard Model Bio \u2014 Erik Reinertsen"
+   },
+   {
+    "url": "https://scholar.google.com/citations?hl=en&user=APy8nq4AAAAJ",
+    "title": "Google Scholar \u2014 Erik Reinertsen"
+   }
+  ],
+  "patents": [],
+  "nobelPrizes": [],
+  "tagline": "Physician-scientist who built biotech data science from startup to a $10.8B Merck acquisition \u2014 now bringing frontier AI to medicine at OpenAI.",
+  "lifespan": null,
+  "birthplace": null,
+  "biography": [
+   "Erik Reinertsen trained across two disciplines at once. After a bachelor's degree in bioengineering at UCLA, he earned an MD from Emory University School of Medicine and a PhD in biomedical engineering from Georgia Tech. During his doctoral work he studied how wearable and clinical sensors could illuminate brain and mental health, co-authoring a widely cited review of digital-sensor monitoring for neuropsychiatric illness with biomedical engineer Gari Clifford.",
+   "He went on to postdoctoral training in artificial intelligence and machine learning at MIT, Massachusetts General Hospital, and Harvard Medical School, and became an affiliate of the Broad Institute. There his research taught machines to read the heart's electrical language: patient contrastive learning for modeling electrocardiograms, and deep learning models that infer cardiac filling pressures from a standard 12-lead ECG. When the pandemic struck, he co-authored a JAMA Network Open study \u2014 cited hundreds of times \u2014 showing that red blood cell distribution width, a routine and inexpensive lab value, signaled mortality risk in hospitalized COVID-19 patients. He later helped assemble the open Harvard-Emory ECG Database so other researchers could build on that work.",
+   "In 2021 he joined Prometheus Biosciences as head of data science, building the data science, machine learning, and software engineering organization from startup through IPO to its $10.8B acquisition by Merck. After evaluating investments at Takeda's venture capital fund and leading AI product and strategy at Standard Model Biomedicine, he joined OpenAI in 2026, where he leads healthcare, life sciences, and scientific research partnerships \u2014 working to translate frontier AI into tools for medicine and discovery."
+  ],
+  "timeline": [
+   {
+    "year": "2018",
+    "title": "Digital Phenotyping Review",
+    "detail": "Publishes a foundational review of physiological and behavioral monitoring with digital sensors for neuropsychiatric illness, with Gari Clifford."
+   },
+   {
+    "year": "2019",
+    "title": "Postdoc in AI/ML",
+    "detail": "Begins postdoctoral training at MIT, Massachusetts General Hospital, and Harvard Medical School, and becomes an affiliate of the Broad Institute."
+   },
+   {
+    "year": "2020",
+    "title": "COVID-19 Risk Marker",
+    "detail": "Co-authors a JAMA Network Open study linking red blood cell distribution width to mortality risk in hospitalized COVID-19 patients."
+   },
+   {
+    "year": "2021",
+    "title": "Head of Data Science",
+    "detail": "Joins Prometheus Biosciences to build its data science, machine learning, and software engineering organization."
+   },
+   {
+    "year": "2022",
+    "title": "ECG Contrastive Learning",
+    "detail": "Publishes patient contrastive learning for ECG modeling in PLOS Computational Biology, and a deep learning model for inferring cardiac filling pressures in JACC: Advances."
+   },
+   {
+    "year": "2023",
+    "title": "$10.8B Acquisition",
+    "detail": "Merck acquires Prometheus Biosciences for $10.8B, capping its run from startup through IPO."
+   },
+   {
+    "year": "2026",
+    "title": "Joins OpenAI",
+    "detail": "Becomes OpenAI's lead for healthcare, life sciences, and scientific research partnerships."
+   }
+  ],
+  "storyContributions": [
+   {
+    "title": "Data Science at Prometheus Biosciences",
+    "detail": "Built and led the data science, machine learning, and software engineering organization from startup through IPO to a $10.8B acquisition by Merck."
+   },
+   {
+    "title": "Patient Contrastive Learning",
+    "detail": "A self-supervised approach that learns expressive representations of electrocardiograms from unlabeled data \u2014 a practical path to ECG-based AI."
+   },
+   {
+    "title": "COVID-19 Mortality Marker",
+    "detail": "Showed that red blood cell distribution width \u2014 a routine, inexpensive lab value \u2014 signaled mortality risk in hospitalized COVID-19 patients."
+   },
+   {
+    "title": "Open ECG Data",
+    "detail": "Helped create the Harvard-Emory ECG Database, an open resource for training and testing cardiac AI."
+   }
+  ],
+  "legacy": [
+   "His career is a template for the physician-engineer: equally fluent in the clinic and the model, he builds the data systems that turn biology into medicine.",
+   "By opening ECG datasets and methods, he lowers the barrier for students and citizen scientists to work on real cardiac AI."
+  ],
+  "didYouKnow": [
+   "He trained as both a physician and an engineer: a BS in bioengineering from UCLA, a PhD in biomedical engineering from Georgia Tech, and an MD from Emory.",
+   "His COVID-19 study of a routine blood-test value has been cited more than 300 times.",
+   "He co-founded a nonprofit supporting digital health startups, and serves on the UCLA Bioengineering alumni advisory board."
+  ],
+  "storyTheme": null,
+  "ownerUserId": null
+ },
+ {
   "slug": "ernest-hemingway",
   "name": "Ernest Hemingway",
   "group": "thought_leader",
@@ -18351,7 +18505,7 @@
   "name": "Ernest Rutherford",
   "group": "scientist",
   "field": "Physics, Chemistry",
-  "era": "20th-Century Physics",
+  "era": "1871\u20131937",
   "summary": "Ernest Rutherford was a pioneering physicist and chemist whose groundbreaking work defined the structure of the atom and the nature of radioactivity. He is celebrated for discovering the atomic nucleus, identifying alpha and beta radiation, and formulating the concept of radioactive half-life. His experimental brilliance laid the foundation for modern nuclear physics.",
   "contributions": [
    "Discovery of Alpha and Beta Radiation: Rutherford identified and named two distinct types of radiation, alpha and beta rays, emitted by radioactive elements like uranium.",
@@ -18763,7 +18917,7 @@
   "name": "Erwin Schr\u00f6dinger",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1887\u20131961",
   "summary": "Erwin Schr\u00f6dinger was an Austrian theoretical physicist whose groundbreaking work laid the foundation for quantum mechanics. He is best known for developing the Schr\u00f6dinger equation, which describes how quantum systems behave, and for the influential \"Schr\u00f6dinger's Cat\" thought experiment. His contributions earned him the Nobel Prize in Physics in 1933 and profoundly shaped modern physics and even molecular biology.",
   "contributions": [
    "Schr\u00f6dinger Equation: He developed the fundamental partial differential equation that describes how the quantum state of a physical system changes over time, becoming a cornerstone of quantum mechanics.",
@@ -20168,7 +20322,7 @@
   "name": "Francis Crick",
   "group": "scientist",
   "field": "Molecular Biology, Biophysics, Neuroscience",
-  "era": "20th-Century Biology",
+  "era": "1916\u20132004",
   "summary": "Francis Crick was a pioneering British molecular biologist, biophysicist, and neuroscientist best known for his pivotal role in deciphering the structure of DNA. His groundbreaking work, alongside James Watson, established the double helix model, profoundly impacting our understanding of heredity and the central mechanisms of life. Later in his career, Crick shifted his focus to theoretical neurobiology, seeking to understand the nature of consciousness.",
   "contributions": [
    "DNA Double Helix Structure: His most famous contribution was the co-discovery with James Watson of the double-helical structure of DNA, which provided the blueprint for understanding genetic inheritance.",
@@ -27592,7 +27746,7 @@
   "name": "Henri Becquerel",
   "group": "scientist",
   "field": "Physics",
-  "era": "Late 19th-Century Physics",
+  "era": "1852\u20131908",
   "summary": "Henri Becquerel was a pioneering French physicist renowned for his accidental discovery of natural radioactivity in 1896. His groundbreaking work with uranium salts revealed that certain elements spontaneously emit penetrating radiation. This discovery revolutionized the understanding of matter and earned him a share of the 1903 Nobel Prize in Physics.",
   "contributions": [
    "Discovery of Radioactivity: Becquerel's observation that uranium spontaneously emitted radiation, even in the dark, marked the discovery of natural radioactivity, fundamentally changing the understanding of atomic structure.",
@@ -28882,7 +29036,7 @@
   "name": "Hideki Yukawa",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1907\u20131981",
   "summary": "Hideki Yukawa was a Japanese theoretical physicist best known for his prediction of the existence of the meson in 1935, a subatomic particle responsible for the strong nuclear force. This pivotal work earned him the Nobel Prize in Physics in 1949, making him the first Japanese Nobel laureate. His theories significantly advanced the field of particle physics and laid foundations for further elementary particle research.",
   "contributions": [
    "Meson Theory of Nuclear Forces: Yukawa proposed that subatomic particles, which he called mesons, mediate the strong force holding atomic nuclei together, a concept foundational to particle physics.",
@@ -30827,7 +30981,7 @@
   "name": "Ivan Pavlov",
   "group": "scientist",
   "field": "Physiology, Psychology",
-  "era": "Late 19th-Early 20th Century Physiology",
+  "era": "1849\u20131936",
   "summary": "Ivan Pavlov was a pioneering Russian physiologist best known for his groundbreaking research on the physiology of digestion, for which he received the Nobel Prize in Physiology or Medicine in 1904. His accidental discovery of \"psychic secretion\" led to his extensive study of conditioned reflexes, establishing the foundational principles of classical conditioning. Pavlov's work profoundly influenced the objective study of behavior and the development of modern psychology and neuroscience.",
   "contributions": [
    "Physiology of Digestion: Pavlov conducted extensive research on the digestive glands and processes, detailing the nervous system's role in regulating digestion, which earned him a Nobel Prize.",
@@ -31149,7 +31303,7 @@
   "name": "J. J. Thomson",
   "group": "scientist",
   "field": "Physics",
-  "era": "Late 19th - Early 20th-Century Physics",
+  "era": "1856\u20131940",
   "summary": "Sir Joseph John Thomson was a British physicist best known for his groundbreaking discovery of the electron in 1897, which fundamentally altered the understanding of atomic structure. His work demonstrated that atoms were not indivisible as previously believed, leading to the development of early atomic models and pioneering the field of mass spectrometry. He received the Nobel Prize in Physics in 1906 for his investigations into the conduction of electricity by gases.",
   "contributions": [
    "Discovery of the Electron: Thomson's experiments with cathode rays provided the first definitive evidence for the existence of the electron, a subatomic particle, disproving the idea of the atom as indivisible.",
@@ -34692,7 +34846,7 @@
   "name": "John Bardeen",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1908\u20131991",
   "summary": "John Bardeen was an American physicist and electrical engineer, uniquely awarded the Nobel Prize in Physics twice for his groundbreaking work. His co-invention of the transistor laid the foundation for modern electronics, while his theory of superconductivity explained a fundamental quantum phenomenon.",
   "contributions": [
    "Transistor Invention: Co-invented the point-contact transistor, a fundamental component that enabled the miniaturization and advancement of almost all modern electronic devices, ushering in the Information Age.",
@@ -40300,6 +40454,48 @@
   "ownerUserId": null
  },
  {
+  "slug": "laura-burkemper",
+  "name": "Laura Burkemper",
+  "group": "thought_leader",
+  "field": "Business & Brand Strategy",
+  "era": "Working Today",
+  "summary": "St. Louis-based business and brand strategist and Founder & CEO of SCALEBLAZER\u00ae, helping companies go from 'Startup to Grownup' \u2014 positioned for investment, scale, and sale. She built 30+ years of expertise inside Coca-Cola, McDonald's, and Express Scripts, holds 80+ venture investments, and co-authored 'Empathy and Understanding in Business' with Chris Voss.",
+  "contributions": [
+   "Founded SCALEBLAZER\u00ae, a strategic growth and brand strategy firm guiding CEOs, entrepreneurs, and celebrity brands",
+   "Created the Investable Storytelling\u2122, Building Brand Capital\u2122, and Negotiating Better Outcomes\u2122 frameworks",
+   "Co-authored 'Empathy and Understanding in Business' with negotiator Chris Voss (2023)"
+  ],
+  "quotes": [],
+  "imageUrl": "https://blogs.umsl.edu/news/files/2024/04/laura-1250.jpg",
+  "relatedCategorySlugs": [],
+  "sources": [
+   {
+    "url": "https://www.scaleblazer.com/",
+    "title": "SCALEBLAZER\u00ae"
+   },
+   {
+    "url": "https://blogs.umsl.edu/news/2024/05/30/laura-burkemper/",
+    "title": "UMSL Daily"
+   },
+   {
+    "url": "https://linkedin.com/in/lauraburkemper",
+    "title": "LinkedIn"
+   }
+  ],
+  "patents": [],
+  "nobelPrizes": [],
+  "tagline": null,
+  "lifespan": null,
+  "birthplace": null,
+  "biography": [],
+  "timeline": [],
+  "storyContributions": [],
+  "legacy": [],
+  "didYouKnow": [],
+  "storyTheme": null,
+  "ownerUserId": null
+ },
+ {
   "slug": "lawrence-bragg",
   "name": "Lawrence Bragg",
   "group": "scientist",
@@ -41231,7 +41427,7 @@
   "name": "Linus Pauling",
   "group": "scientist",
   "field": "Chemistry, Molecular Biology",
-  "era": "20th-Century Science",
+  "era": "1901\u20131994",
   "summary": "Linus Pauling was an American theoretical physical chemist who fundamentally transformed the understanding of chemical bonding and molecular structures, including those of proteins. His diverse work earned him the Nobel Prize in Chemistry in 1954, and his tireless advocacy for nuclear disarmament led to the unshared Nobel Peace Prize in 1962, making him a unique figure in scientific and humanitarian history.",
   "contributions": [
    "Theory of the Chemical Bond: Pauling's work on the nature of the chemical bond introduced concepts like orbital hybridization and electronegativity, providing a theoretical basis for understanding chemical structures and reactions.",
@@ -43610,7 +43806,7 @@
   "name": "Maria Goeppert Mayer",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1906\u20131972",
   "summary": "Maria Goeppert Mayer was a German-American theoretical physicist who developed the nuclear shell model, which explains the structure and stability of atomic nuclei. For this pivotal work, she was awarded the Nobel Prize in Physics in 1963, making her the second woman ever to receive this honor. Her contributions significantly advanced the understanding of fundamental nuclear physics.",
   "contributions": [
    "Nuclear Shell Model: Developed a mathematical model explaining that atomic nuclei have a shell structure, similar to electron shells, accounting for nuclear stability and 'magic numbers.'",
@@ -44547,6 +44743,79 @@
   "ownerUserId": null
  },
  {
+  "slug": "matthew-chase-levy",
+  "name": "Matthew Chase Levy",
+  "group": "scientist",
+  "field": "Fusion, Lasers & AI for Science",
+  "era": "b. 1985",
+  "summary": "American physicist and entrepreneur whose laser-plasma theory supported inertial confinement fusion research at the National Ignition Facility. The first American physicist awarded the Royal Society's Newton International Fellowship, he founded Noble.AI \u2014 one of the first AI-for-science companies \u2014 and holds some of the earliest patents in the field. He is a 2026 candidate for Governor of California.",
+  "contributions": [
+   "Theoretical work on laser-plasma energy absorption supporting inertial confinement fusion research at the National Ignition Facility",
+   "Early patents in machine-learning characterization of dynamical physical systems (\"AI for science\")",
+   "Founded Noble.AI, one of the first AI-for-science companies, backed by Stanford's endowment, Microsoft, and Chevron",
+   "Supervised a new nuclear-radiography capability and supported first demonstrations of magnetic self-organization in laser plasmas at Lawrence Livermore",
+   "First American physicist awarded the Royal Society Newton International Fellowship; youngest Honorary Fellow in Wolfson College, Oxford history (2024)"
+  ],
+  "quotes": [
+   "I've spent my life building solutions. Now I'm ready to build a better California."
+  ],
+  "imageUrl": "/avatars/matthew-chase-levy.jpg",
+  "relatedCategorySlugs": [
+   "physics",
+   "astronomy",
+   "materials-science"
+  ],
+  "sources": [
+   {
+    "url": "https://matthewchaselevy.com/about",
+    "title": "matthewchaselevy.com"
+   },
+   {
+    "url": "https://globalyoungacademy.net/matthew-c-levy/",
+    "title": "Global Young Academy \u2014 Matthew Chase Levy"
+   },
+   {
+    "url": "https://www.wolfson.ox.ac.uk/person/matthew-chase-levy",
+    "title": "Wolfson College, Oxford"
+   },
+   {
+    "url": "https://patents.justia.com/inventor/matthew-chase-levy",
+    "title": "Justia Patents \u2014 Matthew Chase Levy"
+   }
+  ],
+  "patents": [
+   {
+    "url": "https://patents.justia.com/patent/11348028",
+    "year": "2022",
+    "title": "Characterisation of dynamical physical systems",
+    "number": "US 11,348,028"
+   },
+   {
+    "url": "https://patents.justia.com/patent/11113627",
+    "year": "2021",
+    "title": "Characterisation of data sets corresponding to dynamical statistical systems using machine learning",
+    "number": "US 11,113,627"
+   },
+   {
+    "url": "https://patents.justia.com/patent/20220284348",
+    "year": "2022",
+    "title": "Systems and methods for determining reference points for machine learning architectures",
+    "number": "US 2022/0284348 (application)"
+   }
+  ],
+  "nobelPrizes": [],
+  "tagline": "From the physics of the world's most powerful laser to teaching machines the language of science.",
+  "lifespan": null,
+  "birthplace": "Dallas, Texas",
+  "biography": [],
+  "timeline": [],
+  "storyContributions": [],
+  "legacy": [],
+  "didYouKnow": [],
+  "storyTheme": null,
+  "ownerUserId": null
+ },
+ {
   "slug": "maurice-allais",
   "name": "Maurice Allais",
   "group": "scientist",
@@ -44685,7 +44954,7 @@
   "name": "Max Born",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1882\u20131970",
   "summary": "Max Born was a German-British theoretical physicist who played a pivotal role in the development of quantum mechanics. He is best known for his statistical interpretation of the wave function, for which he was awarded the Nobel Prize in Physics in 1954. His work fundamentally changed how scientists conceptualize atomic and subatomic phenomena, moving from classical certainty to a probabilistic understanding of the universe.",
   "contributions": [
    "Statistical Interpretation of the Wave Function: Born's most significant contribution was his probabilistic interpretation of the wave function in quantum mechanics, which posits that quantum mechanics predicts probabilities rather than certainties.",
@@ -44922,7 +45191,7 @@
   "name": "Max Planck",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1858\u20131947",
   "summary": "Max Planck was a German theoretical physicist renowned for originating quantum theory in 1900. His revolutionary idea that energy is emitted in discrete packets, or \"quanta,\" challenged classical physics and laid the groundwork for modern quantum mechanics. This groundbreaking work earned him the Nobel Prize in Physics in 1918 and profoundly influenced subsequent scientific thought, including Albert Einstein's work.",
   "contributions": [
    "Origin of Quantum Theory: Planck proposed that energy is not continuous but exists in discrete, indivisible units called 'quanta,' fundamentally altering the classical understanding of energy.",
@@ -46782,7 +47051,7 @@
   "name": "Murray Gell-Mann",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1929\u20132019",
   "summary": "Murray Gell-Mann was an American theoretical physicist who played a pivotal role in the development of elementary particle theory. He is best known for introducing the concept of quarks as the fundamental building blocks of strongly interacting particles and for his \"Eightfold Way\" classification scheme for hadrons. His groundbreaking work earned him the 1969 Nobel Prize in Physics.",
   "contributions": [
    "Strangeness: Introduced a quantum number called 'strangeness' that helped classify elementary particles and explain their decay processes.",
@@ -47806,7 +48075,7 @@
   "name": "Niels Bohr",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1885\u20131962",
   "summary": "Niels Bohr was a Danish theoretical physicist who made foundational contributions to quantum theory and developed the Bohr model of the atom. His work explained the structure of atoms and the nature of radiation, earning him the Nobel Prize in Physics in 1922. Bohr also introduced the principle of complementarity, profoundly influencing the philosophical interpretation of quantum mechanics.",
   "contributions": [
    "Bohr Model of the Atom: He proposed that electrons orbit the atomic nucleus in fixed, discrete energy levels and that radiation is emitted when electrons jump between these levels, explaining atomic spectra.",
@@ -48279,7 +48548,7 @@
   "name": "Norman Borlaug",
   "group": "scientist",
   "field": "Plant Science, Agriculture",
-  "era": "Green Revolution Era",
+  "era": "1914\u20132009",
   "summary": "Norman Borlaug was an American agronomist and plant pathologist who led initiatives globally that significantly increased agricultural production, an effort known as the Green Revolution. His work in developing high-yield, disease-resistant wheat varieties helped avert widespread famine in developing countries. For his contributions to world peace through increasing food supply, he was awarded the Nobel Peace Prize in 1970.",
   "contributions": [
    "High-Yield, Disease-Resistant Wheat: Developed successive generations of semi-dwarf wheat varieties that were resistant to rust disease and capable of producing significantly higher yields.",
@@ -54134,7 +54403,7 @@
   "name": "Richard Feynman",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1918\u20131988",
   "summary": "Richard Feynman was an American theoretical physicist who shared the 1965 Nobel Prize in Physics for his groundbreaking contributions to quantum electrodynamics (QED). He is celebrated not only for his profound scientific insights but also for his unconventional teaching style, insatiable curiosity, and ability to make complex physics accessible. His work fundamentally reshaped the understanding of particle interactions and left an enduring legacy in science and popular culture.",
   "contributions": [
    "Quantum Electrodynamics (QED): Feynman developed a revolutionary formulation of quantum electrodynamics, explaining the interactions between light and matter and resolving inaccuracies in previous theories, earning him a Nobel Prize.",
@@ -56369,7 +56638,7 @@
   "name": "Robert Koch",
   "group": "scientist",
   "field": "Microbiology",
-  "era": "Late 19th - Early 20th Century",
+  "era": "1843\u20131910",
   "summary": "Robert Koch was a German physician and microbiologist, credited with being one of the main founders of modern bacteriology. He made groundbreaking discoveries by identifying the specific bacteria responsible for anthrax, tuberculosis, and cholera, fundamentally advancing the germ theory of disease. His development of rigorous scientific methods, including Koch's Postulates, established a systematic framework for linking specific microorganisms to diseases, revolutionizing infectious disease research and public health.",
   "contributions": [
    "Identification of Disease-Causing Bacteria: Koch conclusively identified the specific bacterial pathogens for anthrax (*Bacillus anthracis*), tuberculosis (*Mycobacterium tuberculosis*), and cholera (*Vibrio cholerae*), directly linking microbes to diseases.",
@@ -58766,7 +59035,7 @@
   "name": "Santiago Ram\u00f3n y Cajal",
   "group": "scientist",
   "field": "Neuroscience, Histology, Pathology",
-  "era": "Late 19th - Early 20th Century Science",
+  "era": "1852\u20131934",
   "summary": "Santiago Ram\u00f3n y Cajal was a Spanish neuroscientist, pathologist, and histologist who is considered the founder of modern neuroscience. He revolutionized the understanding of the nervous system by demonstrating that neurons are individual, discrete cells, a concept known as the neuron doctrine. His meticulous research, aided by improved staining techniques and exceptional anatomical drawings, earned him a share of the Nobel Prize in Physiology or Medicine in 1906.",
   "contributions": [
    "Neuron Doctrine: He definitively established the neuron as the fundamental, independent unit of the nervous system, communicating across specialized junctions called synapses, disproving the reticular theory.",
@@ -62314,7 +62583,7 @@
   "name": "Subrahmanyan Chandrasekhar",
   "group": "scientist",
   "field": "Astrophysics",
-  "era": "20th-Century Astrophysics",
+  "era": "1910\u20131995",
   "summary": "Subrahmanyan Chandrasekhar was an Indian-American theoretical astrophysicist who revolutionized our understanding of stellar structure and evolution, particularly the fate of massive stars. His most famous contribution, the Chandrasekhar Limit, defined the maximum mass a white dwarf star could sustain before collapsing further. This groundbreaking work earned him a share of the 1983 Nobel Prize in Physics and laid the foundation for the study of neutron stars and black holes.",
   "contributions": [
    "The Chandrasekhar Limit: He determined the maximum mass (approximately 1.4 solar masses) a white dwarf star can have before collapsing further, leading to the formation of neutron stars or black holes.",
@@ -62707,7 +62976,7 @@
   "name": "Svante Arrhenius",
   "group": "scientist",
   "field": "Physical Chemistry",
-  "era": "Late 19th - Early 20th Century Science",
+  "era": "1859\u20131927",
   "summary": "Svante Arrhenius was a groundbreaking Swedish physicist and chemist, best known for his theory of electrolytic dissociation, for which he received the Nobel Prize in Chemistry in 1903. He also developed the Arrhenius equation relating reaction rates to temperature and was the first to quantify the greenhouse effect, establishing a crucial link between atmospheric carbon dioxide and Earth's temperature.",
   "contributions": [
    "Theory of Electrolytic Dissociation: Proposed that acids, bases, and salts dissociate into electrically charged ions when dissolved in water, explaining electrical conductivity in solutions.",
@@ -67002,7 +67271,7 @@
   "name": "Werner Heisenberg",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1901\u20131976",
   "summary": "Werner Heisenberg was a German theoretical physicist best known for his foundational contributions to quantum mechanics. He developed matrix mechanics and, most famously, asserted the uncertainty principle, which places limits on the simultaneous precision with which certain pairs of physical properties of a particle can be known. His groundbreaking work earned him the Nobel Prize in Physics in 1932 for the creation of quantum mechanics.",
   "contributions": [
    "Matrix Mechanics: Heisenberg developed the first complete and correct formulation of quantum mechanics, describing atomic processes and particle properties using matrices.",
@@ -69100,7 +69369,7 @@
   "name": "Wolfgang Pauli",
   "group": "scientist",
   "field": "Physics",
-  "era": "20th-Century Physics",
+  "era": "1900\u20131958",
   "summary": "Wolfgang Pauli was an Austrian-Swiss theoretical physicist who made groundbreaking contributions to quantum mechanics. He is best known for his formulation of the Pauli Exclusion Principle, which dictates the behavior of electrons in atoms and earned him the Nobel Prize in Physics in 1945. His visionary work also included the postulation of the neutrino, a fundamental particle in physics, and significant contributions to quantum field theory and spin theory.",
   "contributions": [
    "Pauli Exclusion Principle: This fundamental principle states that no two identical fermions (like electrons) can occupy the same quantum state simultaneously, explaining the stability of matter and the periodic table.",
@@ -69943,163 +70212,6 @@
    {
     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgnMIyAlxqqda0mG-rwF17HTqzISwumNxTMCID8kyzURMWtpEUSEg-VvINhiQOlQIFuTz-JBigJ4VpGsogBJTwbsBriKc5VCA414DDP3t5LvwQQ18rcQgZamn3uxdNVOQyOQGdx7_yW-xDEFvdBr-fIxA1eBh5BMwFG0JJ",
     "title": "theophano.eu"
-   }
-  ],
-  "patents": [],
-  "nobelPrizes": [],
-  "tagline": null,
-  "lifespan": null,
-  "birthplace": null,
-  "biography": [],
-  "timeline": [],
-  "storyContributions": [],
-  "legacy": [],
-  "didYouKnow": [],
-  "storyTheme": null,
-  "ownerUserId": null
- },
- {
-  "slug": "matthew-chase-levy",
-  "name": "Matthew Chase Levy",
-  "group": "scientist",
-  "field": "Fusion, Lasers & AI for Science",
-  "era": "b. 1985",
-  "summary": "American physicist and entrepreneur whose laser-plasma theory supported inertial confinement fusion research at the National Ignition Facility. The first American physicist awarded the Royal Society's Newton International Fellowship, he founded Noble.AI \u2014 one of the first AI-for-science companies \u2014 and holds some of the earliest patents in the field.",
-  "contributions": [
-   "Theoretical work on laser-plasma energy absorption supporting inertial confinement fusion research at the National Ignition Facility",
-   "Early patents in machine-learning characterization of dynamical physical systems (\"AI for science\")",
-   "Founded Noble.AI, one of the first AI-for-science companies, backed by Stanford's endowment, Microsoft, and Chevron",
-   "Supervised a new nuclear-radiography capability and supported first demonstrations of magnetic self-organization in laser plasmas at Lawrence Livermore",
-   "First American physicist awarded the Royal Society Newton International Fellowship; youngest Honorary Fellow in Wolfson College, Oxford history (2024)"
-  ],
-  "quotes": [
-   "I've spent my life building solutions. Now I'm ready to build a better California."
-  ],
-  "imageUrl": "/avatars/matthew-chase-levy.jpg",
-  "relatedCategorySlugs": [
-   "physics",
-   "astronomy",
-   "materials-science"
-  ],
-  "sources": [
-   {
-    "title": "matthewchaselevy.com",
-    "url": "https://matthewchaselevy.com/about"
-   },
-   {
-    "title": "Global Young Academy \u2014 Matthew Chase Levy",
-    "url": "https://globalyoungacademy.net/matthew-c-levy/"
-   },
-   {
-    "title": "Wolfson College, Oxford",
-    "url": "https://www.wolfson.ox.ac.uk/person/matthew-chase-levy"
-   },
-   {
-    "title": "Justia Patents \u2014 Matthew Chase Levy",
-    "url": "https://patents.justia.com/inventor/matthew-chase-levy"
-   }
-  ],
-  "patents": [
-   {
-    "title": "Characterisation of dynamical physical systems",
-    "number": "US 11,348,028",
-    "year": "2022",
-    "url": "https://patents.justia.com/patent/11348028"
-   },
-   {
-    "title": "Characterisation of data sets corresponding to dynamical statistical systems using machine learning",
-    "number": "US 11,113,627",
-    "year": "2021",
-    "url": "https://patents.justia.com/patent/11113627"
-   },
-   {
-    "title": "Systems and methods for determining reference points for machine learning architectures",
-    "number": "US 2022/0284348 (application)",
-    "year": "2022",
-    "url": "https://patents.justia.com/patent/20220284348"
-   }
-  ],
-  "nobelPrizes": [],
-  "tagline": "From the physics of the world's most powerful laser to teaching machines the language of science.",
-  "lifespan": null,
-  "birthplace": "Dallas, Texas",
-  "biography": [],
-  "timeline": [],
-  "storyContributions": [],
-  "legacy": [],
-  "didYouKnow": [],
-  "storyTheme": null,
-  "ownerUserId": null
- },
- {
-  "slug": "amjad-masad",
-  "name": "Amjad Masad",
-  "group": "thought_leader",
-  "field": "Software & AI",
-  "era": "b. 1986",
-  "summary": "Jordanian-American entrepreneur and founder/CEO of Replit, the browser-based development environment used by tens of millions. He pioneered zero-setup programming in the browser and, with Ghostwriter and Replit Agent, helped popularize AI-assisted and natural-language software creation.",
-  "contributions": [
-   "Founded Replit, pioneering zero-setup, browser-native programming environments",
-   "Mainstreamed AI pair programming with Ghostwriter (2022)",
-   "Launched Replit Agent (2024), turning natural-language descriptions into deployed applications"
-  ],
-  "quotes": [],
-  "imageUrl": "https://cdn.sanity.io/images/bj34pdbp/migration/34acdd3c40a6b8b5de72375b97dfd853818ebfcb-1200x800.jpg?w=1200&h=630&fit=max&fm=jpg",
-  "relatedCategorySlugs": [
-   "physics",
-   "materials-science",
-   "neuroscience"
-  ],
-  "sources": [
-   {
-    "url": "https://replit.com",
-    "title": "Replit"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Amjad_Masad",
-    "title": "Wikipedia"
-   }
-  ],
-  "patents": [],
-  "nobelPrizes": [],
-  "tagline": null,
-  "lifespan": null,
-  "birthplace": null,
-  "biography": [],
-  "timeline": [],
-  "storyContributions": [],
-  "legacy": [],
-  "didYouKnow": [],
-  "storyTheme": null,
-  "ownerUserId": null
- },
- {
-  "slug": "laura-burkemper",
-  "name": "Laura Burkemper",
-  "group": "thought_leader",
-  "field": "Business & Brand Strategy",
-  "era": "Working Today",
-  "summary": "St. Louis-based business and brand strategist and Founder & CEO of SCALEBLAZER\u00ae, helping companies go from 'Startup to Grownup' \u2014 positioned for investment, scale, and sale. She built 30+ years of expertise inside Coca-Cola, McDonald's, and Express Scripts, holds 80+ venture investments, and contributed as a co-author of the multi-expert book 'Empathy and Understanding in Business' alongside Chris Voss.",
-  "contributions": [
-   "Founded SCALEBLAZER\u00ae, a strategic growth and brand strategy firm guiding CEOs, entrepreneurs, and celebrity brands",
-   "Created the Investable Storytelling\u2122, Building Brand Capital\u2122, and Negotiating Better Outcomes\u2122 frameworks",
-   "Co-author of the multi-expert book 'Empathy and Understanding in Business' alongside negotiator Chris Voss (2023)"
-  ],
-  "quotes": [],
-  "imageUrl": "https://blogs.umsl.edu/news/files/2024/04/laura-1250.jpg",
-  "relatedCategorySlugs": [],
-  "sources": [
-   {
-    "url": "https://www.scaleblazer.com/",
-    "title": "SCALEBLAZER\u00ae"
-   },
-   {
-    "url": "https://blogs.umsl.edu/news/2024/05/30/laura-burkemper/",
-    "title": "UMSL Daily"
-   },
-   {
-    "url": "https://linkedin.com/in/lauraburkemper",
-    "title": "LinkedIn"
    }
   ],
   "patents": [],

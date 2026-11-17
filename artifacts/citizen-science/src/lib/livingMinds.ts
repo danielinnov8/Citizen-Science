@@ -2720,6 +2720,160 @@ export const LIVING_MIND_STORIES: Record<string, LivingMindStory> = {
       },
     ],
   },
+
+  "erik-reinertsen": {
+    slug: "erik-reinertsen",
+    name: "Erik Reinertsen",
+    field: "Medicine & Artificial Intelligence",
+    era: "Working Today",
+    born: "Educated in Los Angeles, Atlanta & Cambridge",
+    base: "San Francisco Bay Area, California",
+    tagline:
+      "Physician-scientist who built biotech data science from startup to a $10.8B Merck acquisition — now bringing frontier AI to medicine at OpenAI.",
+    // Served from the web app's committed public dir (attached_assets is
+    // gitignored, so an @assets import would break clean checkouts).
+    imageUrl: "/avatars/erik-reinertsen.jpg",
+    theme: {
+      accent: "#0D9488",
+      accentSoft: "#F0FDFA",
+      accentDeep: "#115E59",
+      heroFrom: "#03211D",
+      heroTo: "#0B3B33",
+      motif: "genome",
+    },
+    biography: [
+      "Erik Reinertsen trained across two disciplines at once. After a bachelor's degree in bioengineering at UCLA, he earned an MD from Emory University School of Medicine and a PhD in biomedical engineering from Georgia Tech. During his doctoral work he studied how wearable and clinical sensors could illuminate brain and mental health, co-authoring a widely cited review of digital-sensor monitoring for neuropsychiatric illness with biomedical engineer Gari Clifford.",
+      "He went on to postdoctoral training in artificial intelligence and machine learning at MIT, Massachusetts General Hospital, and Harvard Medical School, and became an affiliate of the Broad Institute. There his research taught machines to read the heart's electrical language: patient contrastive learning for modeling electrocardiograms, and deep learning models that infer cardiac filling pressures from a standard 12-lead ECG. When the pandemic struck, he co-authored a JAMA Network Open study — cited hundreds of times — showing that red blood cell distribution width, a routine and inexpensive lab value, signaled mortality risk in hospitalized COVID-19 patients. He later helped assemble the open Harvard-Emory ECG Database so other researchers could build on that work.",
+      "In 2021 he joined Prometheus Biosciences as head of data science, building the data science, machine learning, and software engineering organization from startup through IPO to its $10.8B acquisition by Merck. After evaluating investments at Takeda's venture capital fund and leading AI product and strategy at Standard Model Biomedicine, he joined OpenAI in 2026, where he leads healthcare, life sciences, and scientific research partnerships — working to translate frontier AI into tools for medicine and discovery.",
+    ],
+    buildingNow: [
+      {
+        title: "OpenAI Health & Life Sciences",
+        detail:
+          "Leading OpenAI's partnerships across healthcare, life sciences, and scientific research — connecting frontier models with medicine and biology.",
+      },
+      {
+        title: "Demand Discovery Group",
+        detail:
+          "A company-creation fund putting 'Deliberate Innovation' to work originating startups in healthcare, biotech, cybersecurity, and cloud infrastructure.",
+      },
+      {
+        title: "Investing & Advising",
+        detail:
+          "Backing and advising early-stage companies at the intersection of computation and biology.",
+      },
+    ],
+    timeline: [
+      {
+        year: "2016",
+        title: "Clinical Research During MD–PhD",
+        detail:
+          "Co-authors a review and case series on spinal cord ependymoma while training at Emory and Georgia Tech.",
+      },
+      {
+        year: "2018",
+        title: "Digital Phenotyping Review",
+        detail:
+          "Publishes a foundational review of physiological and behavioral monitoring with digital sensors for neuropsychiatric illness, with Gari Clifford.",
+      },
+      {
+        year: "2019",
+        title: "Postdoc in AI/ML",
+        detail:
+          "Begins postdoctoral training at MIT, Massachusetts General Hospital, and Harvard Medical School, and becomes an affiliate of the Broad Institute.",
+      },
+      {
+        year: "2020",
+        title: "COVID-19 Risk Marker",
+        detail:
+          "Co-authors a JAMA Network Open study linking red blood cell distribution width to mortality risk in hospitalized COVID-19 patients.",
+      },
+      {
+        year: "2021",
+        title: "Head of Data Science",
+        detail:
+          "Joins Prometheus Biosciences to build its data science, machine learning, and software engineering organization.",
+      },
+      {
+        year: "2022",
+        title: "ECG Contrastive Learning",
+        detail:
+          "Publishes patient contrastive learning for ECG modeling in PLOS Computational Biology, and a deep learning model for inferring cardiac filling pressures in JACC: Advances.",
+      },
+      {
+        year: "2023",
+        title: "$10.8B Acquisition",
+        detail:
+          "Merck acquires Prometheus Biosciences for $10.8B, capping its run from startup through IPO.",
+      },
+      {
+        year: "2025",
+        title: "AI Product & Strategy",
+        detail:
+          "Leads AI product and strategy at Standard Model Biomedicine, and chairs an AI and real-world evidence panel at the Precision Medicine World Conference.",
+      },
+      {
+        year: "2026",
+        title: "Joins OpenAI",
+        detail:
+          "Becomes OpenAI's lead for healthcare, life sciences, and scientific research partnerships.",
+      },
+    ],
+    contributions: [
+      {
+        title: "Data Science at Prometheus Biosciences",
+        detail:
+          "Built and led the data science, machine learning, and software engineering organization from startup through IPO to a $10.8B acquisition by Merck.",
+      },
+      {
+        title: "Patient Contrastive Learning",
+        detail:
+          "A self-supervised approach that learns expressive representations of electrocardiograms from unlabeled data — a practical path to ECG-based AI.",
+      },
+      {
+        title: "COVID-19 Mortality Marker",
+        detail:
+          "Showed that red blood cell distribution width — a routine, inexpensive lab value — signaled mortality risk in hospitalized COVID-19 patients.",
+      },
+      {
+        title: "Open ECG Data",
+        detail:
+          "Helped create the Harvard-Emory ECG Database, an open resource for training and testing cardiac AI.",
+      },
+      {
+        title: "Digital Phenotyping Review",
+        detail:
+          "Co-authored a foundational review of wearable and digital-sensor monitoring for neuropsychiatric illness.",
+      },
+    ],
+    quotes: [],
+    impact: [
+      "His career is a template for the physician-engineer: equally fluent in the clinic and the model, he builds the data systems that turn biology into medicine.",
+      "By opening ECG datasets and methods, he lowers the barrier for students and citizen scientists to work on real cardiac AI.",
+      "At OpenAI he sits where frontier models meet medicine — shaping how AI reaches researchers, clinicians, and patients.",
+    ],
+    didYouKnow: [
+      "He trained as both a physician and an engineer: a BS in bioengineering from UCLA, a PhD in biomedical engineering from Georgia Tech, and an MD from Emory.",
+      "His COVID-19 study of a routine blood-test value has been cited more than 300 times.",
+      "He co-founded a nonprofit supporting digital health startups, and serves on the UCLA Bioengineering alumni advisory board.",
+    ],
+    relatedCategorySlugs: ["human-health", "neuroscience"],
+    sources: [
+      { title: "erikreinertsen.com", url: "https://erikreinertsen.com" },
+      {
+        title: "UCLA Bioengineering — Erik Reinertsen",
+        url: "https://www.bioeng.ucla.edu/erik-reinertsen",
+      },
+      {
+        title: "Standard Model Bio — Erik Reinertsen",
+        url: "https://www.standardmodel.bio/team/erik/",
+      },
+      {
+        title: "Google Scholar — Erik Reinertsen",
+        url: "https://scholar.google.com/citations?hl=en&user=APy8nq4AAAAJ",
+      },
+    ],
+  },
 };
 
 export function getLivingMindStory(

@@ -32,6 +32,7 @@ export const LIVING_LEGEND_SLUGS: ReadonlySet<string> = new Set([
   "amjad-masad",
   "laura-burkemper",
   "manu-rehani",
+  "erik-reinertsen",
 ]);
 
 export function isKnownLivingLegend(slug: string): boolean {
